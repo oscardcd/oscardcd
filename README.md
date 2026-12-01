@@ -66,6 +66,7 @@ I currently work on **healthcare** and **fintech** products (private repositorie
 
 - 📧 **Email:** [Oscardcd17@gmail.com](mailto:Oscardcd17@gmail.com)
 - 💼 **LinkedIn:** [Óscar Correa](https://www.linkedin.com/in/oscardcdavid)
+- 🤳🏽 **WhatApp:** [oscardcdavid](http://wa.me/3207922066)
 
 ---
 
